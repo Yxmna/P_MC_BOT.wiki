@@ -5,6 +5,7 @@
 ```
 
 Les arguments sont optionnels
+
 Par défaut
 * pseudo = pseudo discord de l'auteur
 * mettre-a-jour = non
