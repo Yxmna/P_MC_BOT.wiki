@@ -3,3 +3,5 @@
 ```
 Affiche le profile d'un compte minecraft
 
+Les arguments sont optionnels
+***
