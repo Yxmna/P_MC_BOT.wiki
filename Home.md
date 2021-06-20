@@ -1,3 +1,11 @@
-Welcome to the P_MC_BOT wiki!
+[](https://cdn.discordapp.com/avatars/593760873160507412/10e6a2e59459bcc9058450460216bf88.webp?size=128)
+# `Command Block`  wiki
+## Liste de toutes les commandes
 
-[/profile](profile)
+## [Profile](profile)
+
+``` 
+/profile (pseudo (-u))
+```
+Affiche le profile
+
