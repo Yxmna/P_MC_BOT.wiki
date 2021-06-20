@@ -7,5 +7,5 @@
 ``` 
 /profile (pseudo (-u))
 ```
-Affiche le profile
+Affiche le profile d'un compte minecraft
 
