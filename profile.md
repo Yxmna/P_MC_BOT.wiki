@@ -27,4 +27,3 @@ Argument|Description|Valeur de défaut
 ![](https://media.discordapp.net/attachments/850784713534865440/856311651221372928/unknown.png?width=290&height=388)
 ![](https://media.discordapp.net/attachments/850784713534865440/856311904581713930/unknown.png?width=290&height=400)
 ![](https://media.discordapp.net/attachments/850784713534865440/856312096214745088/unknown.png?width=290&height=425)
-![](https://media.discordapp.net/attachments/850784713534865440/856312161982611527/unknown.png?width=290&height=250)
