@@ -15,9 +15,9 @@ Les données des joueurs ne se mettent pas automatiquement à jour lors d'une no
 * D'un délais de 30 jours expiré depuis la dernière commande
 
 ## Les arguments
-Argument|Description|Valeur de défaut 
---- | --- | ---
-`pseudo (-u)` | Spécifie un joueur en particulier (-u permet de forcer une mise a jour) | Le pseudo discord de l'auteur de la commande
+Argument|Description|Valeur|Valeur de défaut 
+--- | --- | --- | ---
+`pseudo (-u)` | Spécifie un joueur en particulier (-u permet de forcer une mise a jour) | [texte] | Le pseudo discord de l'auteur de la commande
 
 
 ## Exemple
