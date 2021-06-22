@@ -8,6 +8,8 @@ Onglet disponibles
 * Historiques des pseudos
 * Profile discord si présent sur le discord
 
+Les données ne sont PAS mis a jour a chaque commande (sans avec -u)
+
 
 ## Les arguments
 Argument|Description|Valeur de défaut 
