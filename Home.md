@@ -2,7 +2,7 @@
 # `Command Block`  wiki
 ## Liste de toutes les commandes
 
-## [Profile](profile)
+## [/Profile](profile)
 
 ``` 
 /profile (pseudo (-u))
@@ -10,7 +10,7 @@
 Affiche le profile d'un compte minecraft
 
 
-## [Serveur](serveur)
+## [/Serveur](serveur)
 
 ``` 
 /serveur (serveur)
