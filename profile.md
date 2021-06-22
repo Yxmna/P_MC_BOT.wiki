@@ -17,7 +17,7 @@ Les données des joueurs ne se mettent pas automatiquement à jour lors d'une no
 ## Les arguments
 Argument|Description|Valeur de défaut 
 --- | --- | ---
-`pseudo (-u)` | Spécifie un compte en particulier (-u permet de forcer une mise a jour) | Le pseudo discord de l'auteur de la commande avec la mise a jour désactivé
+`pseudo (-u)` | Spécifie un joueur en particulier (-u permet de forcer une mise a jour) | Le pseudo discord de l'auteur de la commande
 
 
 ## Exemple
