@@ -25,10 +25,3 @@ Argument|Description|Valeur|Valeur de défaut
 /profile pseudo:Yomna -u
 ```
 > Affiche le profile minecraft de `Yomna` en forcant une mise a jour des informations
-
-## Images
-
-
-![](https://media.discordapp.net/attachments/850784713534865440/856311651221372928/unknown.png?width=290&height=388)
-![](https://media.discordapp.net/attachments/850784713534865440/856311904581713930/unknown.png?width=290&height=400)
-![](https://media.discordapp.net/attachments/850784713534865440/856312096214745088/unknown.png?width=290&height=425)
