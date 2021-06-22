@@ -15,5 +15,5 @@ Affiche le profile d'un compte minecraft
 ``` 
 /serveur (serveur)
 ```
-Affiche les information du serveur
+Affiche les informations du serveur
 
