@@ -8,8 +8,11 @@ Onglet disponibles
 * Historiques des pseudos
 * Profile discord si présent sur le discord
 
-Les données ne sont PAS mis a jour a chaque commande (sans avec -u)
-
+Les données des joueurs ne se mettent pas automatiquement à jour lors d'une nouvelle commandes, a l’exception:
+* De l'utilisation de `-u`
+* De l'expiration du rendu 3D du skin
+* D'une nouvelle version de la commande
+* D'un délais de 30 jours expiré depuis la dernière commande
 
 ## Les arguments
 Argument|Description|Valeur de défaut 
