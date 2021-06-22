@@ -9,3 +9,11 @@
 ```
 Affiche le profile d'un compte minecraft
 
+
+## [Serveur](serveur)
+
+``` 
+/serveur (serveur)
+```
+Affiche les information du serveur
+
