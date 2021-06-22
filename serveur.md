@@ -6,7 +6,7 @@ Onglet disponibles
 * Informations
 * Liste des joueurs (max 12)
 
-Les informations sont automatiquement mis a jour après un petit délais 
+Les informations sont automatiquement mis a jour a chaque nouvelle commande, après un petit délais 
 
 ## Les arguments
 Argument|Description|Valeur|Valeur de défaut 
