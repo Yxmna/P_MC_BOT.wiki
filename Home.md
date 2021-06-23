@@ -17,3 +17,11 @@ Affiche le profile d'un compte minecraft
 ```
 Affiche les informations du serveur
 
+
+## [/Compte](compte)
+
+``` 
+/compte pseudo
+```
+Lie le compte discord avec le compte minecraft avec un surnom
+
